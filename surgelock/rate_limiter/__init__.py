@@ -1,1 +1,2 @@
 from surgelock.rate_limiter.base import RateLimiter
+from surgelock.rate_limiter.fixed_window import FixedWindowLimiter
